@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Himnario Nuevo Pacto",
+    "slug": "Himnario Nuevo pacto",
+    "displayName": "Himnario Nuevo Pacto",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.himnario.nuevopacto",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "versionCode": 1
+    }
+  }
+}
